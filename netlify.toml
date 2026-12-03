@@ -1,0 +1,7 @@
+# This repository currently contains no framework, package.json, or build step,
+# so it is deployed as plain static files straight from the repository root.
+# Once the site's source code is added, update `command` and `publish` to match
+# its framework (e.g. command = "npm run build", publish = "dist" for Vite).
+[build]
+  command = ""
+  publish = "."
