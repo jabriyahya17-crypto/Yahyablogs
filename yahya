@@ -1,0 +1,5 @@
+cd C:\Users\jabri\AppData\Local\Claude-3p\local-agent-mode-sessions\7d65fd5c\00000000\1bca3a42\outputs
+
+git remote add origin https://github.com/jabriyahya17/portfolio.git
+git branch -M main
+git push -u origin main
